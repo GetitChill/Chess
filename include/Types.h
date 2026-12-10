@@ -1,9 +1,18 @@
 #pragma once
 
-enum pieces {
-	NA = 0, WP = 1, WK = 2, WB = 3, WR = 4, WQ = 5, WKING = 6,
-	
-	BP = 7, BK = 8, BB = 9, BR = 10, BQ = 11, BKING = 12
+enum class color
+{
+	White, Black
+};
+enum class pieceType
+{
+	Pawn, Knight, Bishop, Rook, Queen, King
+};
+
+struct piece
+{
+	color c;
+	pieceType pt;
 };
 
 typedef bool castlingOptions;
